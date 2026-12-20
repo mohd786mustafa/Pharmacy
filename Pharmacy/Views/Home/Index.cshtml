@@ -1,0 +1,84 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<!-- Medicines Tab -->
+<section id="tab-medicines" class="tab-panel active">
+    <div class="toolbar">
+        <input type="text" id="searchInput" placeholder="Search by medicine name..." />
+        <button id="addMedicineBtn" class="btn-primary">+ Add Medicine</button>
+
+    </div>
+
+    <table id="medicinesTable">
+        <thead>
+            <tr>
+                <th>Full Name</th>
+                <th>Brand</th>
+                <th>Expiry Date</th>
+                <th>Quantity</th>
+                <th>Price</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div class="legend">
+        <span class="badge red"></span> Expiry &lt; 30 days
+        <span class="badge yellow"></span> Stock &lt; 10
+    </div>
+</section>
+
+<!-- Sales Tab -->
+<section id="tab-sales" class="tab-panel">
+    <h2>Sales Records</h2>
+    <table id="salesTable">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Medicine</th>
+                <th>Qty Sold</th>
+                <th>Unit Price</th>
+                <th>Total</th>
+                <th>Sold On</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</section>
+ <!-- Edit Modal -->
+<div id="medicineModal" class="modal hidden">
+    <div class="modal-content">
+        <h2 id="modalTitle">Add Medicine</h2>
+        <form id="medicineForm">
+            <input type="hidden" id="medicineId" />
+            <label>Full Name <input type="text" id="fullName" required /></label>
+            <label>Brand <input type="text" id="brand" required /></label>
+            <label>Notes <textarea id="notes"></textarea></label>
+            <label>Expiry Date <input type="date" id="expiryDate" required /></label>
+            <label>Quantity <input type="number" id="quantity" min="0" required /></label>
+            <label>Price <input type="number" step="0.01" min="0" id="price" required /></label>
+            <div class="modal-actions">
+                <button type="button" id="cancelBtn">Cancel</button>
+                <button type="submit" class="btn-primary">Save</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+ 
+<div id="sellModal" class="modal hidden">
+    <div class="modal-content">
+        <h2>Sell Medicine</h2>
+        <form id="sellForm">
+            <input type="hidden" id="sellMedicineId" />
+            <p id="sellMedicineName"></p>
+            <label>Quantity <input type="number" id="sellQuantity" min="1" required /></label>
+            <div class="modal-actions">
+                <button type="button" id="cancelSellBtn">Cancel</button>
+                <button type="submit" class="btn-primary">Confirm Sale</button>
+            </div>
+        </form>
+    </div>
+</div>

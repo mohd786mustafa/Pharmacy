@@ -1,0 +1,29 @@
+[
+  {
+    "Id": 1,
+    "FullName": "Paracetamol",
+    "Notes": "For fever and mild pain relief",
+    "ExpiryDate": "2027-01-01T00:00:00",
+    "Quantity": 9,
+    "Price": 3.5,
+    "Brand": "Ciplas"
+  },
+  {
+    "Id": 2,
+    "FullName": "Amoxicillin",
+    "Notes": "Antibiotic",
+    "ExpiryDate": "2025-12-01T00:00:00",
+    "Quantity": 4,
+    "Price": 8.75,
+    "Brand": "abc"
+  },
+  {
+    "Id": 3,
+    "FullName": "Saradon",
+    "Notes": "For headache",
+    "ExpiryDate": "2027-01-01T00:00:00",
+    "Quantity": 97,
+    "Price": 2.5,
+    "Brand": "Cipla"
+  }
+]

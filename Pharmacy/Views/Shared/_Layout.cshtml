@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ABC Pharmacy</title>
+    <link rel="stylesheet" href="~/css/site.css" />  
+</head>
+<body>
+    <header class="topbar">
+        <a href="@Url.Action("Index", "Home")" class="tab">
+            <h1> ABC Pharmacy</h1>
+            </a>
+        <nav>
+            @if (ViewData["Title"] != "Privacy Policy") {
+                    <button class="tab active" data-tab="medicines">Medicines</button>
+                    <button class="tab" data-tab="sales">Sales Records</button>
+            <a href="@Url.Action("Privacy", "Home")" class="tab" target="_blank">ℹ️</a>
+            }
+            else{
+                    <a href="@Url.Action("Index", "Home")" class="tab">🏡</a>
+            }
+
+        </nav>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+   
+    <script src="~/js/site.js"></script>
+</body>
+</html>

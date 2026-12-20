@@ -1,0 +1,226 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Sapient\\Pharmacy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|f:\\sapient\\pharmacy\\pharmacy\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|f:\\sapient\\pharmacy\\pharmacy\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|f:\\sapient\\pharmacy\\pharmacy\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|f:\\sapient\\pharmacy\\pharmacy\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|f:\\sapient\\pharmacy\\pharmacy\\services\\jsondataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\services\\jsondataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|f:\\sapient\\pharmacy\\pharmacy\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|f:\\sapient\\pharmacy\\pharmacy\\apicontrollers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\apicontrollers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|f:\\sapient\\pharmacy\\pharmacy\\data\\medicines.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\data\\medicines.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|f:\\sapient\\pharmacy\\pharmacy\\apicontrollers\\medicinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\apicontrollers\\medicinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|f:\\sapient\\pharmacy\\pharmacy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|f:\\sapient\\pharmacy\\pharmacy\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|f:\\sapient\\pharmacy\\pharmacy\\models\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3175936-C05E-45F4-E019-885FC28B5BC1}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\models\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "F:\\Sapient\\Pharmacy\\Pharmacy\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Pharmacy\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "F:\\Sapient\\Pharmacy\\Pharmacy\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Pharmacy\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-08T06:29:39.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JsonDataService.cs",
+              "DocumentMoniker": "F:\\Sapient\\Pharmacy\\Pharmacy\\Services\\JsonDataService.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Services\\JsonDataService.cs",
+              "ToolTip": "F:\\Sapient\\Pharmacy\\Pharmacy\\Services\\JsonDataService.cs",
+              "RelativeToolTip": "Pharmacy\\Services\\JsonDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T13:42:41.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\Sapient\\Pharmacy\\Pharmacy\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pharmacy\\Views\\Home\\Index.cshtml",
+              "ToolTip": "F:\\Sapient\\Pharmacy\\Pharmacy\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Pharmacy\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-07T13:49:35.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "site.css",
+              "DocumentMoniker": "F:\\Sapient\\Pharmacy\\Pharmacy\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Pharmacy\\wwwroot\\css\\site.css",
+              "ToolTip": "F:\\Sapient\\Pharmacy\\Pharmacy\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Pharmacy\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAALUAAAAAAAAAAAAUwNYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-10-07T13:50:19.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\Sapient\\Pharmacy\\Pharmacy\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pharmacy\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\Sapient\\Pharmacy\\Pharmacy\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pharmacy\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-07T13:49:15.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SalesController.cs",
+              "DocumentMoniker": "F:\\Sapient\\Pharmacy\\Pharmacy\\ApiControllers\\SalesController.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\ApiControllers\\SalesController.cs",
+              "ToolTip": "F:\\Sapient\\Pharmacy\\Pharmacy\\ApiControllers\\SalesController.cs",
+              "RelativeToolTip": "Pharmacy\\ApiControllers\\SalesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T13:46:10.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "site.js",
+              "DocumentMoniker": "F:\\Sapient\\Pharmacy\\Pharmacy\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "Pharmacy\\wwwroot\\js\\site.js",
+              "ToolTip": "F:\\Sapient\\Pharmacy\\Pharmacy\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "Pharmacy\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAAABkBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-10-07T13:50:31.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MedicinesController.cs",
+              "DocumentMoniker": "F:\\Sapient\\Pharmacy\\Pharmacy\\ApiControllers\\MedicinesController.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\ApiControllers\\MedicinesController.cs",
+              "ToolTip": "F:\\Sapient\\Pharmacy\\Pharmacy\\ApiControllers\\MedicinesController.cs",
+              "RelativeToolTip": "Pharmacy\\ApiControllers\\MedicinesController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T13:45:27.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "medicines.json",
+              "DocumentMoniker": "F:\\Sapient\\Pharmacy\\Pharmacy\\Data\\medicines.json",
+              "RelativeDocumentMoniker": "Pharmacy\\Data\\medicines.json",
+              "ToolTip": "F:\\Sapient\\Pharmacy\\Pharmacy\\Data\\medicines.json",
+              "RelativeToolTip": "Pharmacy\\Data\\medicines.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-07T13:51:18.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Sapient\\Pharmacy\\Pharmacy\\Program.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Program.cs",
+              "ToolTip": "F:\\Sapient\\Pharmacy\\Pharmacy\\Program.cs",
+              "RelativeToolTip": "Pharmacy\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T13:43:54.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "F:\\Sapient\\Pharmacy\\Pharmacy\\Models\\Sale.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Models\\Sale.cs",
+              "ToolTip": "F:\\Sapient\\Pharmacy\\Pharmacy\\Models\\Sale.cs",
+              "RelativeToolTip": "Pharmacy\\Models\\Sale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T13:41:59.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Medicine.cs",
+              "DocumentMoniker": "F:\\Sapient\\Pharmacy\\Pharmacy\\Models\\Medicine.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Models\\Medicine.cs",
+              "ToolTip": "F:\\Sapient\\Pharmacy\\Pharmacy\\Models\\Medicine.cs",
+              "RelativeToolTip": "Pharmacy\\Models\\Medicine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T13:40:07.366Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
